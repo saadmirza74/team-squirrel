@@ -422,7 +422,7 @@ function App() {
           {contactOpen && (
             <div className="contact-options" id="contact-options">
               <a
-                href="https://www.linkedin.com/company/your-team-page"
+                href="https://www.linkedin.com/company/team-squirrel/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
