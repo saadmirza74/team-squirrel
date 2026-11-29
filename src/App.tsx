@@ -156,8 +156,7 @@ function App() {
           </div>
 
           <div className="hero-footnote">
-            <span className="footnote-line" />
-            Learn together. Build with purpose.
+            Learn together,Build with purpose.
           </div>
         </div>
 
@@ -212,7 +211,7 @@ function App() {
 
         <div className="hero-bottom">
           <span>SCROLL TO EXPLORE</span>
-          <span className="scroll-line" />
+          
           <span>01 / 05</span>
         </div>
       </section>
@@ -229,7 +228,7 @@ function App() {
 
         <div className="about-copy">
           <p className="about-lead">
-            We’re a student led team bringing together creativity,
+            We are a student led team bringing together creativity,
             collaboration, and a passion for technology.
           </p>
           <p className="muted">
@@ -438,7 +437,7 @@ function App() {
 
       <footer className="footer section">
         
-        <p>Curiosity in motion. Built together.</p>
+        
         <a href="#home">Back to top ↑</a>
         <small>© {new Date().getFullYear()} Team Squirrel</small>
       </footer>
