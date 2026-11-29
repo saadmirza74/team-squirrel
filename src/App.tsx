@@ -83,7 +83,7 @@ const members: Member[] = [
     initials: "SS",
     bio: "A PharmD student with a strong interest in pharmacotherapeutics.",
     photo: "/team/syed-salman.jpg",
-    linkedinUrl: "",
+    linkedinUrl: "https://www.linkedin.com/in/salman-zafar-3b2b33452?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
   {
     name: "Shivani Reddy",
