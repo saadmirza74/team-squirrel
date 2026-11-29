@@ -72,7 +72,7 @@ const members: Member[] = [
     name: "Dr. Keerthana Reddy",
     role: "Co-founder / Developer",
     initials: "KR",
-    bio: "A PharmD intern at Sidhu Hospitals.",
+    bio: "A PharmD intern at Sindhu Hospitals.",
     photo: "/team/keerthana-reddy.jpg",
     linkedinUrl:
       "https://www.linkedin.com/in/keerthana-reddy-danam-4049533a6?utm_source=share_via&utm_content=profile&utm_medium=member_android",
