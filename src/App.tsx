@@ -93,7 +93,7 @@ const members: Member[] = [
     linkedinUrl: "https://www.linkedin.com/in/singoori-shivani-reddy-9584723ab?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
   {
-    name: "Aswiya",
+    name: "Shaik Aswiya",
     role: "Developer",
     initials: "SR",
     bio: "A PharmD student with a strong interest in pharmacotherapeutics and pharmacology.",
