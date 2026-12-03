@@ -100,6 +100,14 @@ const members: Member[] = [
     photo: "/team/shivani-reddy.jpg",
     linkedinUrl: "https://www.linkedin.com/in/shaik-aswiya-1826a4405?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
+  {
+    name: "E.Akhila",
+    role: "Developer",
+    initials: "SR",
+    bio: "A PharmD student with a strong interest in microbiology and pharmacology.",
+    photo: "/team/shivani-reddy.jpg",
+    linkedinUrl: "https://www.linkedin.com/in/enakathala-akhila-284984420?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+  },
 ];
 
 function App() {
