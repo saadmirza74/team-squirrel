@@ -58,6 +58,7 @@ const projects = [
   },
 ];
 
+
 const members: Member[] = [
   {
     name: "Mirza Saad",
@@ -65,8 +66,7 @@ const members: Member[] = [
     initials: "MS",
     bio: "A PharmD student and founder of Team Squirrel, with one year of experience in frontend development. Passionate about building innovative web solutions and exploring AI applications in healthcare.",
     photo: "/team/mirza-saad.jpg",
-    linkedinUrl:
-      "https://www.linkedin.com/in/mirza-saad-a96687393?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    linkedinUrl: "https://www.linkedin.com/in/mirza-saad-a96687393?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
   {
     name: "Dr. Keerthana Reddy",
@@ -74,8 +74,7 @@ const members: Member[] = [
     initials: "KR",
     bio: "A PharmD intern at Sindhu Hospitals.",
     photo: "/team/keerthana-reddy.jpg",
-    linkedinUrl:
-      "https://www.linkedin.com/in/keerthana-reddy-danam-4049533a6?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    linkedinUrl: "https://www.linkedin.com/in/keerthana-reddy-danam-4049533a6?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
   {
     name: "Syed Salman",
@@ -91,8 +90,15 @@ const members: Member[] = [
     initials: "SR",
     bio: "A PharmD student with a strong interest in pharmaceutics and pharmacognosy.",
     photo: "/team/shivani-reddy.jpg",
-    linkedinUrl:
-      "https://www.linkedin.com/in/singoori-shivani-reddy-9584723ab?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    linkedinUrl: "https://www.linkedin.com/in/singoori-shivani-reddy-9584723ab?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+  },
+  {
+    name: "Aswiya",
+    role: "Developer",
+    initials: "SR",
+    bio: "A PharmD student with a strong interest in pharmacotherapeutics and pharmacology.",
+    photo: "/team/shivani-reddy.jpg",
+    linkedinUrl: "https://www.linkedin.com/in/shaik-aswiya-1826a4405?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
 ];
 
